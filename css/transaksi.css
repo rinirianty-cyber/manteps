@@ -1,0 +1,43 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body{
+  background: #f4f4f4;
+  padding: 50px;
+}
+
+.transaksi{
+  background: white;
+  padding: 30px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.transaksi h2{
+  text-align: center;
+  margin-bottom: 30px;
+  color: green;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td{
+  border: 1px solid #ccc;
+  padding: 15px;
+  text-align: center;
+}
+
+table th{
+  background: green;
+  color: white;
+}

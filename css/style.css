@@ -1,0 +1,126 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body{
+  background: #f4f4f4;
+}
+
+nav{
+  background: green;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 50px;
+}
+
+/* Hero */
+.hero{
+  height: 90vh;
+
+  background-image:
+  linear-gradient(
+  rgba(0,0,0,0.5),
+  rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.hero-text{
+  color: white;
+}
+
+.hero-text h2{
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.hero-text p{
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Button Group */
+.button-group{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button{
+  padding: 12px 25px;
+
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.login-btn{
+  background: green;
+  color: white;
+}
+
+.login-btn:hover{
+  background: darkgreen;
+}
+
+.register-btn{
+  background: white;
+  color: green;
+}
+
+.register-btn:hover{
+  background: #ddd;
+}
+
+/* About */
+.about{
+  background: white;
+
+  padding: 80px 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+
+  flex-wrap: wrap;
+}
+
+.about-image img{
+  width: 350px;
+}
+
+.about-text{
+  width: 500px;
+}
+
+.about-text h2{
+  font-size: 40px;
+  color: green;
+
+  margin-bottom: 20px;
+}
+
+.about-text p{
+  line-height: 1.8;
+  margin-bottom: 15px;
+
+  color: #555;
+}

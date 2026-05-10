@@ -1,0 +1,175 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body{
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+  linear-gradient(135deg,
+  #1b5e20,
+  #66bb6a);
+}
+
+/* Container */
+.container{
+  width: 1000px;
+  height: 620px;
+
+  background: white;
+
+  border-radius: 25px;
+  overflow: hidden;
+
+  display: flex;
+
+  box-shadow:
+  0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* Left Side */
+.left{
+  width: 50%;
+
+  background:
+  linear-gradient(
+  rgba(0,0,0,0.5),
+  rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 50px;
+  text-align: center;
+}
+
+.left h1{
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.left p{
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.left img{
+  width: 140px;
+}
+
+/* Right Side */
+.right{
+  width: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #ffffff;
+}
+
+.register-box{
+  width: 80%;
+}
+
+.register-box h2{
+  font-size: 40px;
+  color: #2e7d32;
+
+  margin-bottom: 10px;
+}
+
+.subtitle{
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Input */
+input{
+  width: 100%;
+
+  padding: 16px;
+  margin-bottom: 18px;
+
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+
+  font-size: 15px;
+
+  transition: 0.3s;
+}
+
+input:focus{
+  border-color: #4caf50;
+
+  box-shadow:
+  0 0 8px rgba(76,175,80,0.4);
+
+  outline: none;
+}
+
+/* Button */
+button{
+  width: 100%;
+
+  padding: 16px;
+
+  border: none;
+  border-radius: 12px;
+
+  background:
+  linear-gradient(
+  135deg,
+  #43a047,
+  #2e7d32);
+
+  color: white;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover{
+  transform: translateY(-3px);
+
+  box-shadow:
+  0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Link */
+.login-link{
+  margin-top: 20px;
+
+  text-align: center;
+  color: #666;
+}
+
+.login-link a{
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover{
+  text-decoration: underline;
+}
